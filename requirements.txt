@@ -1,0 +1,9 @@
+pandas
+pyyaml
+matplotlib
+seaborn
+sqlalchemy
+streamlit
+psycopg2-binary
+mysql-connector-python
+python-dotenv
